@@ -254,3 +254,101 @@ body {
   .line-body { font-size: 16px; line-height: 2; }
   .hero h1 { font-size: 28px; }
 }
+
+/* ------------------------------------------------ nav --------------------- */
+#nav {
+  position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.96);
+  border-bottom: 1px solid var(--line); backdrop-filter: blur(6px);
+}
+.nav-inner {
+  max-width: 880px; margin: 0 auto; padding: 10px 20px;
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+}
+.brand { font-weight: 800; font-size: 17px; color: var(--ink); text-decoration: none; }
+.nav-links { display: flex; gap: 4px; flex: 1; }
+.nav-links button, .nav-controls button {
+  font: inherit; font-size: 14px; font-weight: 600; color: var(--ink);
+  background: transparent; border: none; border-radius: 8px; padding: 7px 11px; cursor: pointer;
+}
+.nav-links button:hover, .nav-controls button:hover { background: #eef2f9; }
+.nav-controls { display: flex; gap: 4px; }
+.nav-controls button { border: 1px solid var(--line); background: #fff; }
+
+/* ------------------------------------------------ page -------------------- */
+.page { max-width: 760px; }
+.page h1 { font-size: 24px; margin: 4px 0 6px; }
+.page h2 { font-size: 18px; margin: 26px 0 10px; }
+.muted { color: var(--muted); }
+
+/* ------------------------------------------------ stats ------------------- */
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 12px; }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; text-align: center; box-shadow: var(--shadow); }
+.stat-num { font-size: 24px; font-weight: 800; }
+.stat-label { color: var(--muted); font-size: 13px; margin-top: 4px; }
+
+/* ------------------------------------------------ badges ------------------ */
+.badge-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.badge {
+  display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 12px;
+  border: 1px solid var(--line); background: #f8fafc; opacity: 0.45; filter: grayscale(1);
+}
+.badge.got { opacity: 1; filter: none; background: var(--card); border-color: #ffd98a; box-shadow: 0 4px 14px rgba(217,119,6,0.12); }
+.badge-icon { font-size: 22px; }
+.badge-name { font-size: 13px; font-weight: 600; }
+
+/* ------------------------------------------------ weak areas --------------- */
+.weak-list { display: flex; flex-direction: column; gap: 8px; }
+.weak-row { display: flex; align-items: center; gap: 12px; }
+.weak-tag { flex: 0 0 200px; font-size: 14px; font-weight: 600; }
+.weak-bar { flex: 1; height: 10px; background: #e7ecf5; border-radius: 999px; overflow: hidden; }
+.weak-bar > div { height: 100%; background: linear-gradient(90deg, var(--rose), #fb7185); }
+.weak-n { flex: 0 0 30px; text-align: right; color: var(--muted); font-size: 13px; }
+
+/* ------------------------------------------------ rules ------------------- */
+.rule-list { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.rule-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 14px; }
+.rule-card summary { cursor: pointer; display: flex; justify-content: space-between; gap: 10px; padding: 10px 0; font-size: 15px; }
+.rule-card summary span { color: var(--muted); font-weight: 500; }
+.rule-en { font-size: 14px; }
+.rule-zh { color: var(--muted); font-size: 14px; }
+.rule-ex { background: var(--blue-bg); border-radius: 8px; padding: 8px 12px; font-size: 14px; font-style: italic; }
+
+/* ------------------------------------------------ author ------------------ */
+.author-help { background: #f8fafc; border: 1px solid var(--line); border-radius: 10px; padding: 12px; font-size: 13px; white-space: pre-wrap; color: #33405a; }
+.author-form { display: flex; flex-direction: column; gap: 8px; margin: 14px 0; max-width: 640px; }
+.author-form label { font-weight: 700; font-size: 14px; margin-top: 6px; }
+.author-form input, .author-form select, .author-form textarea {
+  font: inherit; font-size: 15px; padding: 10px 12px; border: 1px solid #c7d2e2; border-radius: 9px;
+}
+.author-form textarea { resize: vertical; line-height: 1.7; font-family: ui-monospace, Consolas, monospace; }
+.author-form input:focus, .author-form select:focus, .author-form textarea:focus { outline: 2px solid var(--blue); outline-offset: 0; border-color: transparent; }
+
+/* ------------------------------------------------ custom ------------------ */
+.custom-section { margin-top: 8px; }
+.custom-section h3 { margin: 18px 0 10px; }
+.custom-row {
+  display: flex; align-items: center; gap: 10px; background: var(--card);
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px;
+}
+.custom-row .ex-title { flex: 1; font-weight: 700; }
+.custom-badge { font-size: 12px; font-weight: 700; color: var(--blue); background: var(--blue-bg); border-radius: 999px; padding: 2px 10px; }
+.mini-del { font: inherit; font-size: 13px; color: var(--rose); background: none; border: none; cursor: pointer; }
+
+/* ------------------------------------------------ recommend --------------- */
+.recommend.panel { background: #fdf3e2; border: 1px solid #ffe3ae; border-radius: 14px; padding: 14px 16px; margin-bottom: 18px; }
+.recommend h3 { margin: 0; font-size: 17px; }
+.rec-sub { margin: 2px 0 12px; color: #7a5a1e; font-size: 13px; }
+.recommend .ex-list { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+
+/* ------------------------------------------------ timer & keyboard -------- */
+.timer { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--blue); }
+.word.clickable:focus, .gap:focus, .none-btn:focus, .hint-btn:focus {
+  outline: 3px solid var(--blue); outline-offset: 1px; background: #eaf1ff;
+}
+.page-actions { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+
+@media (max-width: 560px) {
+  .stat-grid { grid-template-columns: 1fr 1fr; }
+  .weak-tag { flex-basis: 130px; }
+  .nav-inner { gap: 8px; }
+}
